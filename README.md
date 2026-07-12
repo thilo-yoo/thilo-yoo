@@ -47,6 +47,17 @@ Structure annotation · ClinVar/UniProt mapping · AF Server analysis · static 
 
 ---
 
+#### [AnjeonDong](https://github.com/thilo-yoo/anjeondong-safety) — Multisensory street safety (Dongjak)
+
+| | |
+|:--|:--|
+| **Repository** | [thilo-yoo/anjeondong-safety](https://github.com/thilo-yoo/anjeondong-safety) |
+| **Focus** | Lenticular PETG fencing · multisensory construction-edge kit · map-layer safety awareness |
+
+Policy-league work for **Dongjak-gu** redevelopment streets: angle-triggered warnings (distance / eye-height / slope), plus a **AnjeonDong** concept for data-informed detours on everyday map UX. Curated visuals retained for reuse.
+
+---
+
 ### Interests
 
 - Lysosomal storage disorders (MPS II and related LSD logic)
