@@ -1,7 +1,7 @@
 # Thilo Yoo
 
 **Structural biology · Protein design · Lysosomal disease mechanisms**  
-*구조생물학 · 단백질 설계 · 리소좀 질환 기전*
+*구조생물학 · 단백질 설계 · 리소좀 질환 기전 · 화학공학적 공정 렌즈*
 
 ---
 
@@ -14,6 +14,7 @@ I care about questions that stay scientifically honest:
 - What can be claimed from a crystal structure (PDB **5FQL**) and public variant data—before wet-lab residual activity is in hand?
 - When AlphaFold returns near-WT folds for pathogenic alleles, what does that *not* tell us about stability or trafficking?
 - How should **surface interfaces** be chosen for stabilization strategies when the disease node is fully buried?
+- How does a **chemical-engineering lens** (mass balance, unit operations, fault modes, gated scale-up) reframe “measured activity loss”?
 
 > 목표는 “예쁜 결합”이 아니라 **기능적 구조(competence)의 회복 가능성을 구조적으로 가늠하는 일**입니다.
 
@@ -27,11 +28,21 @@ I care about questions that stay scientifically honest:
 |:--|:--|
 | **Live site** | [thilo-yoo.github.io/idsx-lab](https://thilo-yoo.github.io/idsx-lab/) |
 | **Repository** | [thilo-yoo/idsx-lab](https://github.com/thilo-yoo/idsx-lab) |
+| **Master package (2026-07)** | [Portal page](https://thilo-yoo.github.io/idsx-lab/pages/master-package.html) · [Chronicle](https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/01_research_chronicle.md) · [12-mo plan](https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/02_12month_plan.md) · [Advisor deck (PPTX)](https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/IDSX_Master_Advisor_Presentation.pptx) |
 | **Target** | Human IDS · UniProt P22304 · PDB 5FQL |
 
 **What it is**
 
 A public research portal documenting a **structure-first triage** of IDS missense variants for *chaperone / stabilizer amenability as a proxy*—with explicit **non-claims** (no therapeutic efficacy asserted).
+
+**2026-07 Master package adds**
+
+- Development chronicle (what was built, in order, without over-summarizing)
+- Strength map (which layers are solid vs open)
+- Track A (module + surface patch) vs Track B (neo-pocket / CTSS) tension, stated honestly
+- 90-day and 12-month gated execution plan
+- 30-slide advisor Keynote/PPTX for faculty / expert consultation
+- Chemical-engineering symbolic frame (throughput of functional enzyme molecules)
 
 **Core ideas**
 
@@ -43,7 +54,7 @@ A public research portal documenting a **structure-first triage** of IDS missens
 
 **Stack / methods**
 
-Structure annotation · ClinVar/UniProt mapping · AF Server analysis · static documentation site
+Structure annotation · ClinVar/UniProt mapping · amenability rules · AF Server analysis · ΔΔG/CTSS exploration · static documentation site
 
 ---
 
@@ -63,6 +74,7 @@ Policy-league work for **Dongjak-gu** redevelopment streets: angle-triggered war
 - Lysosomal storage disorders (MPS II and related LSD logic)
 - Pharmacological chaperones as **condition libraries** (e.g. GCase–ambroxol as reference, not off-target prescription)
 - De novo binder design pipelines (RFdiffusion-class tools) as *downstream* of structural triage
+- Process-engineering metaphors for trafficking / quality control
 - Clear scientific writing: claim / non-claim hygiene
 
 ---
@@ -70,8 +82,10 @@ Policy-league work for **Dongjak-gu** redevelopment streets: angle-triggered war
 ### Selected links
 
 - **IDSX portal:** https://thilo-yoo.github.io/idsx-lab/
-- **AF job catalog (on site):** https://thilo-yoo.github.io/idsx-lab/pages/af-catalog.html
+- **Master package:** https://thilo-yoo.github.io/idsx-lab/pages/master-package.html
+- **AF job catalog:** https://thilo-yoo.github.io/idsx-lab/pages/af-catalog.html
 - **Framework note:** https://thilo-yoo.github.io/idsx-lab/pages/framework.html
+- **Research chronicle (repo):** https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/01_research_chronicle.md
 
 ---
 
@@ -86,5 +100,6 @@ Work shared here is an **early, structure-driven research frame**—useful for p
 <p align="left">
   <img src="https://img.shields.io/badge/Focus-Structural_biology-1B4F72?style=flat-square" alt="focus"/>
   <img src="https://img.shields.io/badge/Project-IDSX_Lab-5B9FD4?style=flat-square" alt="idsx"/>
+  <img src="https://img.shields.io/badge/Master-2026--07-6B4C9A?style=flat-square" alt="master"/>
   <img src="https://img.shields.io/badge/Site-GitHub_Pages-2ea44f?style=flat-square" alt="pages"/>
 </p>
