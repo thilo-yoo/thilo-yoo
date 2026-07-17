@@ -86,6 +86,9 @@ Policy-league work for **Dongjak-gu** redevelopment streets: angle-triggered war
 - **AF job catalog:** https://thilo-yoo.github.io/idsx-lab/pages/af-catalog.html
 - **Framework note:** https://thilo-yoo.github.io/idsx-lab/pages/framework.html
 - **Research chronicle (repo):** https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/01_research_chronicle.md
+- **Gap checklist (what next):** https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/06_gap_checklist.md
+- **Process KPI page:** https://thilo-yoo.github.io/idsx-lab/pages/process-kpi.html
+- **ChemE framework:** https://github.com/thilo-yoo/idsx-lab/blob/main/docs/master-package/04_chemeng_framework.md
 
 ---
 
